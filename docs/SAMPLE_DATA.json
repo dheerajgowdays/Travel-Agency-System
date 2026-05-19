@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "name": "Travel Admin",
+      "email": "admin@travel.com",
+      "password": "Admin@123",
+      "role": "ADMIN"
+    },
+    {
+      "name": "Aarav Customer",
+      "email": "customer@travel.com",
+      "password": "Customer@123",
+      "role": "CUSTOMER"
+    }
+  ],
+  "packages": [
+    {
+      "packageName": "Goa Beach Escape",
+      "destination": "Goa",
+      "duration": "4D/3N",
+      "price": 15999,
+      "hotelName": "Sea Crown Resort",
+      "transportType": "Flight + Cab",
+      "availableSeats": 30,
+      "ratings": 4.6,
+      "offerPercentage": 12
+    },
+    {
+      "packageName": "Manali Snow Retreat",
+      "destination": "Manali",
+      "duration": "5D/4N",
+      "price": 21999,
+      "hotelName": "Himalayan Nest",
+      "transportType": "Volvo Bus",
+      "availableSeats": 24,
+      "ratings": 4.7,
+      "offerPercentage": 8
+    }
+  ]
+}
