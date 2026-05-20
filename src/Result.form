@@ -63,7 +63,7 @@
             <TitledBorder title="Booking">
               <Border PropertyName="innerBorder" info="org.netbeans.modules.form.compat2.border.LineBorderInfo">
                 <LineBorder thickness="3">
-                  <Color PropertyName="color" blue="ff" green="66" red="66" type="rgb"/>
+                  <Color PropertyName="color" blue="92" green="80" red="0" type="rgb"/>
                 </LineBorder>
               </Border>
               <Font PropertyName="font" name="Tahoma" size="14" style="1"/>

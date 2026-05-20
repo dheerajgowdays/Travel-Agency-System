@@ -50,7 +50,7 @@
             <TitledBorder title="View and Edit">
               <Border PropertyName="innerBorder" info="org.netbeans.modules.form.compat2.border.LineBorderInfo">
                 <LineBorder thickness="3">
-                  <Color PropertyName="color" blue="ff" green="66" red="66" type="rgb"/>
+                  <Color PropertyName="color" blue="92" green="80" red="0" type="rgb"/>
                 </LineBorder>
               </Border>
               <Font PropertyName="font" name="Times New Roman" size="18" style="1"/>
